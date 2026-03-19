@@ -6,9 +6,9 @@ from rich.console import Console
 console = Console()
 
 # ============================================================
-SENDER_EMAIL = "your_gmail@gmail.com"
-SENDER_APP_PASSWORD = "your16charpassword"
-RECEIVER_EMAIL = "your_gmail@gmail.com"
+SENDER_EMAIL = "emmanuelshugadan@gmail.com"
+SENDER_APP_PASSWORD = "zattmchvramyebzn"
+RECEIVER_EMAIL = "emmanuelshugadan@gmail.com"
 # ============================================================
 
 def send_alert(changes, directory):
